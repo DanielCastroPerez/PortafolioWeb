@@ -2,16 +2,16 @@
 export const projectsData = [
   {
     title: "The Pixel Vault",
-    description: "Plataforma e-commerce para la venta de videojuegos desarrollada en equipo con metodología Scrum. Con estilo retro, pixel art y neón, enfocada en videojuegos digitales y merchandising oficial.",
+    description: "Plataforma de comercio electrónico para videojuegos, desarrollada en equipo con metodología Scrum. Combina una estética retro de pixel art y neón con una propuesta enfocada en videojuegos digitales y merchandising.",
     technologies: ["Java", "Spring Boot", "HTML", "CSS", "JavaScript", "Bootstrap", "Git"],
     image: "assets/Imagenes/the_pixel_vault/Inicio.png",
     demoUrl: "https://dianasgarciar.github.io/The-Pixel-Vault/", 
-    repoUrl: "https://github.com/DianaSGarciaR/The-Pixel-Vault" ,
-    repoApi: "https://github.com/DiegoG1608/API-The-Pixel-Vault"
+    repoUrl: "https://github.com/DanielCastroPerez/The-Pixel-Vault" ,
+    repoApi: "https://github.com/DanielCastroPerez/API-The-Pixel-Vault"
   },
   {
     title: "Mini Sitio Web Generation",
-    description: "Proyecto web colaborativo enfocado en buenas prácticas de maquetación, diseño responsivo y control de versiones. Muestra lugares turísticos de interés y proporciona información relevante para los visitantes. Con secion decomida tipica.",
+    description: "Proyecto web colaborativo enfocado en buenas prácticas de maquetación, diseño responsivo y control de versiones. Presenta lugares turísticos de interés y una sección dedicada a la comida típica.",
     technologies: ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
     image: "assets/Imagenes/sitio_web/inicio.png",
     demoUrl: "https://danielcastroperez.github.io/Mini-sitio-web-GENERATION/",
@@ -20,7 +20,7 @@ export const projectsData = [
   },
   {
     title: "Gryffindor Resistance",
-    description: "Plataforma interactiva orientada a la experiencia de usuario desarrollada durante una Hackathon Generation.Una pagina de reclutamiento para la resistencia de Gryffindor, con un diseño atractivo y funcionalidad intuitiva.",
+    description: "Sitio interactivo de reclutamiento para la resistencia de Gryffindor, desarrollado durante una hackatón de Generation. Ofrece una experiencia temática con una interfaz visual e intuitiva.",
     technologies: ["HTML5", "CSS3", "JavaScript", "Scrum"],
     image: "assets/Imagenes/griffindor/Inicio.png",
     demoUrl: "https://danielcastroperez.github.io/Gryffindor-Resistance/",
@@ -29,7 +29,7 @@ export const projectsData = [
   },
   {
     title: "App Learning Flutter & FastAPI Backend",
-    description: "Ecosistema con aplicación móvil educativa para aprender widgets básicos de Flutter, conectada a una API REST en Python. Esta app permite a los usuarios explorar y aprender sobre los widgets de Flutter, mientras que el backend proporciona datos y funcionalidades adicionales a través de la API REST.",
+    description: "Aplicación móvil educativa para explorar y aprender widgets básicos de Flutter. Se conecta con una API REST desarrollada en Python con FastAPI.",
     technologies: ["Flutter", "Dart", "Python", "FastAPI", "REST API"],
     image: "assets/Imagenes/app_learning/Inicio.png",
     demoUrl: "https://danielcastroperez.github.io/APP_LEARNING_FLUTTER/",

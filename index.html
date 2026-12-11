@@ -17,7 +17,8 @@
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top border-bottom border-secondary border-opacity-25">
     <div class="container">
       <a class="navbar-brand fw-bold text-primary" href="#"><i class="bi bi-code-slash me-2"></i>Daniel Castro Perez</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir navegación">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
@@ -33,17 +34,20 @@
   </nav>
 
   <!-- Hero Section -->
-  <header class="hero-section text-center text-lg-start">
+  <header class="hero-section text-center">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-lg-8">
-          <h1 class="display-4 fw-bold text-white mb-3">Hola, soy Desarrollador Backend Development</h1>
+      <div class="row align-items-center justify-content-center">
+        <div class="col-md-10 col-lg-8">
+          <h1 class="display-4 fw-bold text-white mb-3">Hola, soy Daniel Castro Pérez</h1>
           <p class="lead text-secondary mb-4">
-            Especializado en backend con experiencia en Java, Spring Boot, Python, FastAPI y maquetación web moderna. Enfocado en construir soluciones eficientes y escalables.
+            Desarrollador de software enfocado en backend, con experiencia en Java, Spring Boot, Python y FastAPI. Me interesa construir soluciones eficientes, claras y escalables.
           </p>
-          <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+          <div class="d-flex flex-wrap gap-3 justify-content-center">
             <a href="#projects" class="btn btn-primary btn-lg"><i class="bi bi-folder-check me-2"></i>Ver Proyectos</a>
             <a href="#contact" class="btn btn-outline-light btn-lg"><i class="bi bi-envelope me-2"></i>Contactar</a>
+            <a id="resume-link" class="btn btn-outline-light btn-lg" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-file-earmark-pdf me-2"></i>Descargar CV
+            </a>
           </div>
         </div>
       </div>
@@ -54,12 +58,14 @@
   <section id="about" class="py-5 bg-dark bg-opacity-50">
     <div class="container">
       <h2 class="fw-bold mb-4 text-primary"><i class="bi bi-person me-2"></i>Sobre Mí</h2>
-      <p class="text-secondary lead">
-        ¡Hola! Soy desarrollador de software, curioso por naturaleza y apasionado por crear.
-        Me gusta encontrar oportunidades en las pequeñas cosas del día a día y convertirlas en ideas que puedan transformarse en soluciones tecnológicas.
-        Disfruto experimentar, construir proyectos y aprender en el proceso. Siempre estoy imaginando qué podría crear después. 
-        Disfruto trabajar con metodologías ágiles como Scrum y participar en proyectos de impacto real.
-      </p>
+      <p id="about-description" class="text-secondary lead"></p>
+      <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#hobbies-collapse"
+        aria-expanded="false" aria-controls="hobbies-collapse">
+        <i class="bi bi-dice-6-fill me-2"></i>Mis hobbies
+      </button>
+      <div class="collapse mt-3" id="hobbies-collapse">
+        <ul class="row g-3 list-unstyled mb-0" id="hobbies-container"></ul>
+      </div>
     </div>
   </section>
 
@@ -67,33 +73,7 @@
   <section id="experience" class="py-5">
     <div class="container">
       <h2 class="fw-bold mb-5 text-primary"><i class="bi bi-briefcase me-2"></i>Experiencia Laboral</h2>
-      <div class="timeline">
-        
-        <div class="timeline-item">
-          <h4 class="text-white fw-semibold mb-1">Freelance | Aztek</h4>
-          <span class="text-primary small fw-bold">Enero 2026 – Junio 2026</span>
-          <p class="text-secondary mt-2 mb-0">
-            Diagnóstico y resolución de incidencias críticas en software backend en Python. Administración y optimización de bases de datos relacionales ejecutando consultas complejas.
-          </p>
-        </div>
-
-        <div class="timeline-item">
-          <h4 class="text-white fw-semibold mb-1">Programador Python Jr. | Aztek</h4>
-          <span class="text-primary small fw-bold">Febrero 2023 – Junio 2025</span>
-          <p class="text-secondary mt-2 mb-0">
-            Desarrollo y mantenimiento de aplicaciones utilizando Python, PHP y SQL, consumiendo APIs REST. Implementación de mejoras de interfaz, validaciones de negocio y soporte en servidores Linux.
-          </p>
-        </div>
-
-        <div class="timeline-item">
-          <h4 class="text-white fw-semibold mb-1">Desarrollador de Aplicaciones | Servicio Social TECnM</h4>
-          <span class="text-primary small fw-bold">Febrero 2022 – Agosto 2022</span>
-          <p class="text-secondary mt-2 mb-0">
-            Creación de aplicaciones para gestión de información institucional y certificados con Power Apps y SQL Server. Migración de datos masivos desde Excel y creación de dashboards.
-          </p>
-        </div>
-
-      </div>
+      <div class="timeline" id="experience-container"></div>
     </div>
   </section>
 
@@ -101,32 +81,7 @@
   <section id="skills" class="py-5 bg-dark bg-opacity-50 skills-section">
     <div class="container">
       <h2 class="fw-bold mb-4 text-primary"><i class="bi bi-cpu me-2"></i>Habilidades Técnicas</h2>
-      <div class="row g-3">
-        <div class="col-md-4">
-          <div class="p-3 bg-secondary bg-opacity-10 rounded border border-secondary border-opacity-25 h-100">
-            <h5 class="text-info mb-3">Backend & DB</h5>
-            <p class="mb-0 text-secondary">Java, Spring Boot, Python, FastAPI, SQL, REST APIs</p>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="p-3 bg-secondary bg-opacity-10 rounded border border-secondary border-opacity-25 h-100">
-            <h5 class="text-info mb-3">Frontend & Móvil</h5>
-            <p class="mb-0 text-secondary">HTML5, CSS3, JavaScript, Bootstrap, Flutter</p>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="p-3 bg-secondary bg-opacity-10 rounded border border-secondary border-opacity-25 h-100">
-            <h5 class="text-info mb-3">Herramientas & Metodologías</h5>
-            <p class="mb-0 text-secondary">Git, GitHub, Linux, Agile / Scrum, Jira</p>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="p-3 bg-secondary bg-opacity-10 rounded border border-secondary border-opacity-25 h-100">
-            <h5 class="text-info mb-3">Habilidades blandas</h5>
-            <p class="mb-0 text-secondary">Comunicación efectiva, trabajo en equipo, resolución de problemas, liderazgo</p>
-          </div>
-        </div>
-      </div>
+      <div class="row g-3" id="skills-container"></div>
     </div>
   </section>
 
@@ -141,14 +96,23 @@
     </div>
   </section>
 
+  <!-- Cursos y certificados -->
+  <section id="courses" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-2 text-primary"><i class="bi bi-award me-2"></i>Cursos y certificados</h2>
+      <p class="text-secondary mb-4">Formación y documentos disponibles para consultar.</p>
+      <div class="row g-3" id="courses-container"></div>
+    </div>
+  </section>
+
   <!-- Contacto / Footer -->
   <footer id="contact" class="py-5 bg-dark border-top border-secondary border-opacity-25 text-center">
     <div class="container">
       <h2 class="fw-bold text-primary mb-3">¿Hablamos?</h2>
       <p class="text-secondary mb-4">Estoy disponible para oportunidades laborales y colaboraciones.</p>
       <div class="d-flex justify-content-center gap-3 mb-4">
-        <a href="https://github.com/danielcastroperez" target="_blank" class="btn btn-outline-light btn-lg rounded-circle"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/danielcastroperez/" target="_blank" class="btn btn-outline-primary btn-lg rounded-circle"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/danielcastroperez" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Daniel Castro Pérez" class="btn btn-outline-light btn-lg rounded-circle"><i class="bi bi-github" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/danielcastroperez/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Daniel Castro Pérez" class="btn btn-outline-primary btn-lg rounded-circle"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
       </div>
       <p class="text-secondary small mb-0">© Portafolio Web - Daniel Castro Perez</p>
     </div>
