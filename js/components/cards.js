@@ -32,8 +32,8 @@ export const createProjectCard = (project) => {
         <div class="card-body d-flex flex-column">
           <h5 class="card-title text-info fw-bold mb-2">${title}</h5>
           <p class="card-text text-light-50 small mb-3 flex-grow-1">${description}</p>
-          <p class="card-text text-light-50 small mb-3 "><p class="text-info">Problema:</p> ${problem}</p>
-          <p class="card-text text-light-50 small mb-3"><p class="text-info">Solución:</p> ${solution}</p>
+          <p class="card-text text-light-50 small mb-3 "><span class="text-info">Problema:</span> ${problem}</p>
+          <p class="card-text text-light-50 small mb-3"><span class="text-info">Solución:</span> ${solution}</p>
           
           <div class="mb-3">
             ${renderBadges(technologies)}
