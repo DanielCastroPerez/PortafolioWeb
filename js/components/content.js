@@ -6,7 +6,7 @@ export const createHobbyItem = ({ icon, title, description }) => `
   <li class="col-md-6">
     <article class="h-100 rounded border border-secondary border-opacity-25 bg-secondary bg-opacity-10 p-3">
       <h3 class="h5 text-info"><i class="bi ${icon} me-2" aria-hidden="true"></i>${title}</h3>
-      <p class="text-secondary mb-0">${description}</p>
+      <p class="text-secondario mb-0">${description}</p>
     </article>
   </li>
 `;
@@ -15,7 +15,7 @@ export const createExperienceItem = ({ role, organization, period, description, 
   <article class="timeline-item">
     <h3 class="h4 text-white fw-semibold mb-1">${role} | ${organization}</h3>
     <p class="text-primary small fw-bold mb-2">${period}</p>
-    <p class="text-secondary mt-2">${description}</p>
+    <p class="text-secondario mt-2">${description}</p>
     <div>${renderBadges(technologies)}</div>
   </article>
 `;
@@ -29,11 +29,12 @@ export const createSkillCard = ({ title, technologies }) => `
   </div>
 `;
 
-export const createCourseCard = ({ title, type, document }) => `
+export const createCourseCard = ({ title, type, document, info }) => `
   <div class="col-md-6 col-lg-4">
     <article class="course-card p-4 rounded border border-secondary border-opacity-25 h-100 d-flex flex-column">
       <span class="badge text-bg-info align-self-start mb-3">${type}</span>
       <h3 class="h5 text-white">${title}</h3>
+      <p class="text-secondario mt-2 mb-4">${info}</p>
       <a class="btn btn-outline-primary mt-auto align-self-start" href="${encodeURI(document)}"
         target="_blank" rel="noopener noreferrer">
         <i class="bi bi-file-earmark-pdf me-2" aria-hidden="true"></i>Abrir documento

@@ -33,3 +33,15 @@ renderCollection('experience-container', portfolioData.experience, createExperie
 renderCollection('skills-container', portfolioData.skills, createSkillCard);
 renderCollection('projects-container', projectsData, createProjectCard);
 renderCollection('courses-container', portfolioData.courses, createCourseCard);
+
+const navbarCollapse = document.getElementById('navbarNav');
+
+if (!navbarCollapse) {
+  throw new Error('No se encontró el menú de navegación #navbarNav.');
+}
+
+window.addEventListener('scroll', () => {
+  if (window.matchMedia('(max-width: 991.98px)').matches && navbarCollapse.classList.contains('show')) {
+    bootstrap.Collapse.getOrCreateInstance(navbarCollapse).hide();
+  }
+}, { passive: true });

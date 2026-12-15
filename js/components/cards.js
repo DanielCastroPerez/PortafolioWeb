@@ -2,7 +2,7 @@ import { renderBadges } from './content.js';
 
 // Función principal que construye la tarjeta HTML de un proyecto
 export const createProjectCard = (project) => {
-  const { title, description, technologies, image, demoUrl, repoUrl, repoApi} = project;
+  const { title, description, problem, solution, technologies, image, demoUrl, repoUrl, repoApi} = project;
 
   // Botón Demo (solo si existe demoUrl)
   const demoButton = demoUrl 
@@ -32,6 +32,8 @@ export const createProjectCard = (project) => {
         <div class="card-body d-flex flex-column">
           <h5 class="card-title text-info fw-bold mb-2">${title}</h5>
           <p class="card-text text-light-50 small mb-3 flex-grow-1">${description}</p>
+          <p class="card-text text-light-50 small mb-3 "><p class="text-info">Problema:</p> ${problem}</p>
+          <p class="card-text text-light-50 small mb-3"><p class="text-info">Solución:</p> ${solution}</p>
           
           <div class="mb-3">
             ${renderBadges(technologies)}

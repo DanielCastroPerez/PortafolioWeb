@@ -14,7 +14,7 @@
 <body>
 
   <!-- Navegación -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top border-bottom border-secondary border-opacity-25">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary border-opacity-25 sticky-top">
     <div class="container">
       <a class="navbar-brand fw-bold text-primary" href="#"><i class="bi bi-code-slash me-2"></i>Daniel Castro Perez</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -23,9 +23,10 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
           <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
         </ul>
@@ -34,13 +35,18 @@
   </nav>
 
   <!-- Hero Section -->
-  <header class="hero-section text-center">
+  <header class="hero-section text-center py-5" id="inicio">
     <div class="container">
+      <img src="assets/Foto/portafolio.jpeg" alt="Daniel Castro Pérez" class="rounded-circle mb-3" width="260" height="260">
       <div class="row align-items-center justify-content-center">
         <div class="col-md-10 col-lg-8">
           <h1 class="display-4 fw-bold text-white mb-3">Hola, soy Daniel Castro Pérez</h1>
-          <p class="lead text-secondary mb-4">
-            Desarrollador de software enfocado en backend, con experiencia en Java, Spring Boot, Python y FastAPI. Me interesa construir soluciones eficientes, claras y escalables.
+          <!-- agregar que estoy titulado y tengo cedula profesional -->
+          <p class="lead text-secondario mb-4"> 
+            Desarrollador de software enfocado en backend, titulado en Ingeniería en Informática y con cédula profesional, con experiencia en Java, Spring Boot, Python y FastAPI.
+          </p>
+          <p class="text-secondario">
+            Me interesa construir soluciones eficientes, claras y escalables, aplicando buenas prácticas de desarrollo y manteniendo un enfoque constante en el aprendizaje y la mejora continua.
           </p>
           <div class="d-flex flex-wrap gap-3 justify-content-center">
             <a href="#projects" class="btn btn-primary btn-lg"><i class="bi bi-folder-check me-2"></i>Ver Proyectos</a>
@@ -58,7 +64,7 @@
   <section id="about" class="py-5 bg-dark bg-opacity-50">
     <div class="container">
       <h2 class="fw-bold mb-4 text-primary"><i class="bi bi-person me-2"></i>Sobre Mí</h2>
-      <p id="about-description" class="text-secondary lead"></p>
+      <p id="about-description" class="text-secondario lead"></p>
       <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#hobbies-collapse"
         aria-expanded="false" aria-controls="hobbies-collapse">
         <i class="bi bi-dice-6-fill me-2"></i>Mis hobbies
@@ -66,6 +72,13 @@
       <div class="collapse mt-3" id="hobbies-collapse">
         <ul class="row g-3 list-unstyled mb-0" id="hobbies-container"></ul>
       </div>
+    </div>
+  </section>
+  <!-- Habilidades Técnicas -->
+  <section id="skills" class="py-5 bg-dark bg-opacity-50 skills-section">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-primary"><i class="bi bi-cpu me-2"></i>Habilidades Técnicas</h2>
+      <div class="row g-3" id="skills-container"></div>
     </div>
   </section>
 
@@ -77,19 +90,12 @@
     </div>
   </section>
 
-  <!-- Habilidades Técnicas -->
-  <section id="skills" class="py-5 bg-dark bg-opacity-50 skills-section">
-    <div class="container">
-      <h2 class="fw-bold mb-4 text-primary"><i class="bi bi-cpu me-2"></i>Habilidades Técnicas</h2>
-      <div class="row g-3" id="skills-container"></div>
-    </div>
-  </section>
 
   <!-- Seccion de Proyectos (Inyección DOM con JS) -->
   <section id="projects" class="py-5">
     <div class="container">
       <h2 class="fw-bold mb-2 text-primary"><i class="bi bi-code-square me-2"></i>Proyectos Estelares</h2>
-      <p class="text-secondary mb-4">Selección de proyectos donde aplico mis conocimientos en frontend, backend y desarrollo móvil.</p>
+      <p class="text-secondario mb-4">Selección de proyectos donde aplico mis conocimientos en frontend, backend y desarrollo móvil.</p>
       
       <!-- Contenedor donde app.js inyecta dinámicamente las tarjetas -->
       <div class="row" id="projects-container"></div>
@@ -100,7 +106,7 @@
   <section id="courses" class="py-5">
     <div class="container">
       <h2 class="fw-bold mb-2 text-primary"><i class="bi bi-award me-2"></i>Cursos y certificados</h2>
-      <p class="text-secondary mb-4">Formación y documentos disponibles para consultar.</p>
+      <p class="text-secondario mb-4">Formación y documentos disponibles para consultar.</p>
       <div class="row g-3" id="courses-container"></div>
     </div>
   </section>
@@ -109,12 +115,12 @@
   <footer id="contact" class="py-5 bg-dark border-top border-secondary border-opacity-25 text-center">
     <div class="container">
       <h2 class="fw-bold text-primary mb-3">¿Hablamos?</h2>
-      <p class="text-secondary mb-4">Estoy disponible para oportunidades laborales y colaboraciones.</p>
+      <p class="text-secondario mb-4">Estoy disponible para oportunidades laborales y colaboraciones.</p>
       <div class="d-flex justify-content-center gap-3 mb-4">
         <a href="https://github.com/danielcastroperez" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Daniel Castro Pérez" class="btn btn-outline-light btn-lg rounded-circle"><i class="bi bi-github" aria-hidden="true"></i></a>
         <a href="https://www.linkedin.com/in/danielcastroperez/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Daniel Castro Pérez" class="btn btn-outline-primary btn-lg rounded-circle"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
       </div>
-      <p class="text-secondary small mb-0">© Portafolio Web - Daniel Castro Perez</p>
+      <p class="text-secondario small mb-0">© Portafolio Web - Daniel Castro Perez</p>
     </div>
   </footer>
 
@@ -124,3 +130,17 @@
   <script type="module" src="js/app.js"></script>
 </body>
 </html>
+
+<!-- 
+<head>
+    <title>Daniel Castro Pérez | Full Stack Developer</title>
+
+    <meta name="description" content="Portafolio profesional de desarrollo web.">
+
+
+    <meta property="og:title" content="Daniel Castro Pérez | Full Stack Developer">
+    <meta property="og:description" content="Conoce mis proyectos y habilidades tecnológicas.">
+    <meta property="og:image" content="https://usuario.github.io/portafolio/preview.png">
+    <meta property="og:url" content="https://danielcastroperez.github.io/PortafolioWeb/">
+    <meta property="og:type" content="website">
+</head> -->

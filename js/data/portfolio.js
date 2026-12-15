@@ -71,24 +71,28 @@ export const portfolioData = {
   ],
   courses: [
     {
-      title: 'Inteligencia Artificial para principiantes',
+      title: 'Inteligencia Artificial para principiantes | Infotec',
       type: 'Curso',
-      document: 'assets/documentos/curso-Inteligencia-Artificial -principiante.pdf'
+      document: 'assets/documentos/curso-Inteligencia-Artificial -principiante.pdf',
+      info: 'Curso que aborda diferentes aspectos de la inteligencia artificial con enfoque en sus aplicaciones prácticas.'
     },
     {
-      title: 'Inteligencia Artificial',
+      title: 'Inteligencia Artificial | Tecnológico Nacional de México',
       type: 'Curso',
-      document: 'assets/documentos/curso-Inteligencia-Artificial.pdf'
+      document: 'assets/documentos/curso-Inteligencia-Artificial.pdf',
+      info: 'Curso de formación intensivo en inteligencia artificial, cubriendo conceptos básicos, algoritmos y aplicaciones prácticas.'
     },
     {
-      title: 'Introducción a Java',
+      title: 'Introducción a Java | Accenture',
       type: 'Curso',
-      document: 'assets/documentos/curso-Introducción-Java .pdf'
+      document: 'assets/documentos/curso-Introducción-Java .pdf',
+      info: 'Curso de introducción a Java, cubriendo conceptos básicos, sintaxis y programación orientada a objetos.'
     },
     {
-      title: 'Diploma de Daniel Castro Pérez',
+      title: 'Desarrollador Java Full Stack | Generation',
       type: 'Diploma',
-      document: 'assets/documentos/Diploma-Daniel-Castro-Pérez.pdf'
+      document: 'assets/documentos/Diploma-Daniel-Castro-Pérez.pdf',
+      info: 'Curso de formación intensivo en desarrollo de software, abarcando tecnologías de frontend, backend y bases de datos, con enfoque en proyectos prácticos y metodologías ágiles.'
     }
   ]
 };
