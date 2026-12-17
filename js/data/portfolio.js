@@ -71,7 +71,7 @@ export const portfolioData = {
   ],
   courses: [
     {
-      title: 'Inteligencia Artificial para principiantes | Infotec',
+      title: 'Inteligencia Artificial para principiantes | INFOTEC',
       type: 'Curso',
       document: 'assets/documentos/curso-Inteligencia-Artificial -principiante.pdf',
       info: 'Curso que aborda diferentes aspectos de la inteligencia artificial con enfoque en sus aplicaciones prácticas.'
@@ -93,6 +93,12 @@ export const portfolioData = {
       type: 'Diploma',
       document: 'assets/documentos/Diploma-Daniel-Castro-Pérez.pdf',
       info: 'Curso de formación intensivo en desarrollo de software, abarcando tecnologías de frontend, backend y bases de datos, con enfoque en proyectos prácticos y metodologías ágiles.'
+    },
+    {
+      title: 'Database Design | Oracle Academy',
+      type: 'Diploma',
+      document: 'assets/documentos/DANIEL CASTRO PEREZ_Database_Design.pdf',
+      info: 'Formación en diseño y administración de bases de datos relacionales. Aprendí a identificar entidades, atributos y relaciones, así como a aplicar las cuatro primeras formas normales para estructurar bases de datos, reducir la redundancia y mantener la integridad de la información.'
     }
   ]
 };
