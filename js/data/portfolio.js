@@ -71,31 +71,36 @@ export const portfolioData = {
   ],
   courses: [
     {
-      title: 'Inteligencia Artificial para principiantes | INFOTEC',
+      title: 'Inteligencia Artificial para principiantes',
+      academy: 'Infotec',
       type: 'Curso',
       document: 'assets/documentos/curso-Inteligencia-Artificial -principiante.pdf',
       info: 'Curso que aborda diferentes aspectos de la inteligencia artificial con enfoque en sus aplicaciones prácticas.'
     },
     {
-      title: 'Inteligencia Artificial | Tecnológico Nacional de México',
+      title: 'Inteligencia Artificial',
+      academy:"Tecnológico Nacional de México",
       type: 'Curso',
       document: 'assets/documentos/curso-Inteligencia-Artificial.pdf',
       info: 'Curso de formación intensivo en inteligencia artificial, cubriendo conceptos básicos, algoritmos y aplicaciones prácticas.'
     },
     {
-      title: 'Introducción a Java | Accenture',
+      title: 'Introducción a Java',
+      academy:"Accenture",
       type: 'Curso',
       document: 'assets/documentos/curso-Introducción-Java .pdf',
       info: 'Curso de introducción a Java, cubriendo conceptos básicos, sintaxis y programación orientada a objetos.'
     },
     {
-      title: 'Desarrollador Java Full Stack | Generation',
+      title: 'Desarrollador Java Full Stack',
+      academy:"Generation",
       type: 'Diploma',
       document: 'assets/documentos/Diploma-Daniel-Castro-Pérez.pdf',
       info: 'Curso de formación intensivo en desarrollo de software, abarcando tecnologías de frontend, backend y bases de datos, con enfoque en proyectos prácticos y metodologías ágiles.'
     },
     {
-      title: 'Database Design | Oracle Academy',
+      title: 'Database Design',
+      academy:"Oracle Academy",
       type: 'Diploma',
       document: 'assets/documentos/DANIEL CASTRO PEREZ_Database_Design.pdf',
       info: 'Formación en diseño y administración de bases de datos relacionales. Aprendí a identificar entidades, atributos y relaciones, así como a aplicar las cuatro primeras formas normales para estructurar bases de datos, reducir la redundancia y mantener la integridad de la información.'

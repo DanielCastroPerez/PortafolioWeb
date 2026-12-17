@@ -29,11 +29,14 @@ export const createSkillCard = ({ title, technologies }) => `
   </div>
 `;
 
-export const createCourseCard = ({ title, type, document, info }) => `
+export const createCourseCard = ({ title, academy, type, document, info }) => `
   <div class="col-md-6 col-lg-4">
     <article class="course-card p-4 rounded border border-secondary border-opacity-25 h-100 d-flex flex-column">
-      <span class="badge text-bg-info align-self-start mb-3">${type}</span>
-      <h3 class="h5 text-white">${title}</h3>
+      <span class="small text-info fw-semibold text-uppercase mb-2">${type}</span>
+      <h3 class="h5 text-white fw-semibold mb-2">${title}</h3>
+      <p class="small text-info mb-2">
+        <i class="bi bi-building me-2" aria-hidden="true"></i>${academy}
+      </p>
       <p class="text-secondario mt-2 mb-4">${info}</p>
       <a class="btn btn-outline-primary mt-auto align-self-start" href="${encodeURI(document)}"
         target="_blank" rel="noopener noreferrer">
